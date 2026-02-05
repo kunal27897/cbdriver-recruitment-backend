@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_common_sections_cta_blocks",
+  "info": {
+    "displayName": "CTABlock"
+  },
+  "options": {},
+  "attributes": {
+    "BackgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Heading": {
+      "type": "string"
+    },
+    "Details": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

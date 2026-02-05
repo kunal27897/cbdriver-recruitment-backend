@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_common_sections_other_benefits",
+  "info": {
+    "displayName": "OtherBenefits"
+  },
+  "options": {},
+  "attributes": {
+    "Heading": {
+      "type": "string"
+    },
+    "Image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Points": {
+      "type": "component",
+      "component": "common-sections.feature-points",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_common_sections_smart_hiring_benefits",
+  "info": {
+    "displayName": "SmartHiringBenefits"
+  },
+  "options": {},
+  "attributes": {
+    "Image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Benefits": {
+      "type": "component",
+      "component": "common-sections.benefits",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

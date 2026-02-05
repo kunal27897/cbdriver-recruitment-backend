@@ -1,0 +1,26 @@
+{
+  "kind": "singleType",
+  "collectionName": "terms_and_conditions_pages",
+  "info": {
+    "singularName": "terms-and-conditions-page",
+    "pluralName": "terms-and-conditions-pages",
+    "displayName": "Terms and Conditions Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "PageTitle": {
+      "type": "string"
+    },
+    "Content": {
+      "type": "blocks"
+    },
+    "SEO": {
+      "type": "component",
+      "component": "common-sections.seo",
+      "repeatable": false
+    }
+  }
+}

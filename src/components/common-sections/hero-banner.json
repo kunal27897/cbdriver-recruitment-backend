@@ -1,0 +1,46 @@
+{
+  "collectionName": "components_common_sections_hero_banners",
+  "info": {
+    "displayName": "HeroBanner"
+  },
+  "options": {},
+  "attributes": {
+    "Subtitle": {
+      "type": "string"
+    },
+    "Heading": {
+      "type": "string"
+    },
+    "Tab1": {
+      "type": "component",
+      "component": "common-sections.tab",
+      "repeatable": false
+    },
+    "Tab2": {
+      "type": "component",
+      "component": "common-sections.tab",
+      "repeatable": false
+    },
+    "Image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "AutoplayVideo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "files",
+        "videos",
+        "images",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

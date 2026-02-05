@@ -1,0 +1,65 @@
+{
+  "kind": "singleType",
+  "collectionName": "home_pages",
+  "info": {
+    "singularName": "home-page",
+    "pluralName": "home-pages",
+    "displayName": "Home Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "HeroBanner": {
+      "type": "component",
+      "component": "common-sections.hero-banner",
+      "repeatable": false
+    },
+    "DriverAds": {
+      "type": "component",
+      "component": "common-sections.driver-ads",
+      "repeatable": false
+    },
+    "PurchaseDriverProfile": {
+      "type": "component",
+      "component": "common-sections.driver-ads",
+      "repeatable": false
+    },
+    "Clientele": {
+      "type": "component",
+      "component": "common-sections.clientele",
+      "repeatable": false
+    },
+    "AboutCBDriver": {
+      "type": "component",
+      "component": "common-sections.about-cb-driver",
+      "repeatable": false
+    },
+    "DriverAdPromo": {
+      "type": "component",
+      "component": "common-sections.driver-ad-promo",
+      "repeatable": false
+    },
+    "Testimonials": {
+      "type": "component",
+      "component": "common-sections.testimonials-block",
+      "repeatable": false
+    },
+    "RecruiterFeature": {
+      "type": "component",
+      "component": "common-sections.recruiter-feature",
+      "repeatable": false
+    },
+    "HeroStatement": {
+      "type": "component",
+      "component": "common-sections.hero-statement",
+      "repeatable": false
+    },
+    "SEO": {
+      "type": "component",
+      "component": "common-sections.seo",
+      "repeatable": false
+    }
+  }
+}

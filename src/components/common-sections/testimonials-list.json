@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_common_sections_testimonials_lists",
+  "info": {
+    "displayName": "TestimonialsList"
+  },
+  "options": {},
+  "attributes": {
+    "SupportingImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Heading": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "string"
+    },
+    "Testimonials": {
+      "type": "component",
+      "component": "common-sections.testimonial",
+      "repeatable": true
+    },
+    "SupportingText": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_common_sections_points",
+  "info": {
+    "displayName": "Points"
+  },
+  "options": {},
+  "attributes": {
+    "Text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

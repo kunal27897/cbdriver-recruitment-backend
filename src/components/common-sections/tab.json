@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_common_sections_tabs",
+  "info": {
+    "displayName": "Tab"
+  },
+  "options": {},
+  "attributes": {
+    "TabHeading": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "string"
+    },
+    "CTAButtonText": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_common_sections_tabs_blocks",
+  "info": {
+    "displayName": "TabsBlock"
+  },
+  "options": {},
+  "attributes": {
+    "TabHeading": {
+      "type": "string"
+    },
+    "Layout": {
+      "type": "enumeration",
+      "default": "Full Width",
+      "enum": [
+        "Half Width",
+        "Full Width"
+      ]
+    },
+    "Items": {
+      "type": "component",
+      "component": "common-sections.items",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

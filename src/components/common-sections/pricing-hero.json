@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_common_sections_pricing_heroes",
+  "info": {
+    "displayName": "PricingHero"
+  },
+  "options": {},
+  "attributes": {
+    "Heading": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "string"
+    },
+    "Points": {
+      "type": "component",
+      "component": "common-sections.points",
+      "repeatable": true
+    },
+    "CTAButtonText": {
+      "type": "string"
+    },
+    "Image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

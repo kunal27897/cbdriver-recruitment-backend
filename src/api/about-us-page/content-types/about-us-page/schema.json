@@ -1,0 +1,50 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_us_pages",
+  "info": {
+    "singularName": "about-us-page",
+    "pluralName": "about-us-pages",
+    "displayName": "About us Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "AboutUsHero": {
+      "type": "component",
+      "component": "common-sections.about-us-hero",
+      "repeatable": false
+    },
+    "SimplifiedHiring": {
+      "type": "component",
+      "component": "common-sections.simplified-hiring",
+      "repeatable": false
+    },
+    "AboutCBDriver": {
+      "type": "component",
+      "component": "common-sections.about-cb-driver",
+      "repeatable": false
+    },
+    "SmartHiringSolution": {
+      "type": "component",
+      "component": "common-sections.smart-hiring-solution",
+      "repeatable": false
+    },
+    "Clientele": {
+      "type": "component",
+      "component": "common-sections.clientele",
+      "repeatable": false
+    },
+    "CTA": {
+      "type": "component",
+      "component": "common-sections.cta-block",
+      "repeatable": false
+    },
+    "SEO": {
+      "type": "component",
+      "component": "common-sections.seo",
+      "repeatable": false
+    }
+  }
+}

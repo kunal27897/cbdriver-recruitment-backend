@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_common_sections_statistics",
+  "info": {
+    "displayName": "Statistics"
+  },
+  "options": {},
+  "attributes": {
+    "Points": {
+      "type": "component",
+      "component": "common-sections.statistic-points",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

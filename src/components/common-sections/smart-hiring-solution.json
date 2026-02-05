@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_common_sections_smart_hiring_solutions",
+  "info": {
+    "displayName": "SmartHiringSolution"
+  },
+  "options": {},
+  "attributes": {
+    "Heading": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "string"
+    },
+    "CTATitle": {
+      "type": "string"
+    },
+    "CTASubtitle": {
+      "type": "string"
+    },
+    "CTAButton": {
+      "type": "component",
+      "component": "common-sections.button",
+      "repeatable": true
+    },
+    "Features": {
+      "type": "component",
+      "component": "common-sections.features",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

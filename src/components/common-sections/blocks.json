@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_common_sections_blocks",
+  "info": {
+    "displayName": "Blocks"
+  },
+  "options": {},
+  "attributes": {
+    "BlockTitle": {
+      "type": "string"
+    },
+    "FAQs": {
+      "type": "component",
+      "component": "common-sections.faq",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

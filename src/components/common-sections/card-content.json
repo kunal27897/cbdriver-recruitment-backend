@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_common_sections_card_contents",
+  "info": {
+    "displayName": "CardContent"
+  },
+  "options": {},
+  "attributes": {
+    "Icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Title": {
+      "type": "string"
+    },
+    "Text": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

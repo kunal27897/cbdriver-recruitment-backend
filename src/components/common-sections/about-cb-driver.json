@@ -1,0 +1,49 @@
+{
+  "collectionName": "components_common_sections_about_cb_drivers",
+  "info": {
+    "displayName": "AboutCBDriver"
+  },
+  "options": {},
+  "attributes": {
+    "Heading": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "string"
+    },
+    "Image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "BackgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "YoutubeUrl": {
+      "type": "string"
+    },
+    "Features": {
+      "type": "component",
+      "component": "common-sections.features",
+      "repeatable": true
+    },
+    "CTAButton": {
+      "type": "component",
+      "component": "common-sections.button",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

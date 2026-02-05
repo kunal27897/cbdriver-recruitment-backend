@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_common_sections_testimonials",
+  "info": {
+    "displayName": "Testimonial"
+  },
+  "options": {},
+  "attributes": {
+    "Description": {
+      "type": "string"
+    },
+    "Author": {
+      "type": "string"
+    },
+    "Position": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

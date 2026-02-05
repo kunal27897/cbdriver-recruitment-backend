@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_common_sections_features_banners",
+  "info": {
+    "displayName": "FeaturesBanner"
+  },
+  "options": {},
+  "attributes": {
+    "Heading": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "string"
+    },
+    "CTAButtonText": {
+      "type": "string"
+    },
+    "Image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Points": {
+      "type": "component",
+      "component": "common-sections.feature-points",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

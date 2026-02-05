@@ -1,0 +1,50 @@
+{
+  "kind": "singleType",
+  "collectionName": "pricing_pages",
+  "info": {
+    "singularName": "pricing-page",
+    "pluralName": "pricing-pages",
+    "displayName": "Pricing Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "PricingHero": {
+      "type": "component",
+      "component": "common-sections.pricing-hero",
+      "repeatable": false
+    },
+    "HireYourWay": {
+      "type": "component",
+      "component": "common-sections.hire-your-way",
+      "repeatable": false
+    },
+    "SmartHiringBenefits": {
+      "type": "component",
+      "component": "common-sections.smart-hiring-benefits",
+      "repeatable": false
+    },
+    "DriverAdPricing": {
+      "type": "component",
+      "component": "common-sections.driver-ad-pricing",
+      "repeatable": false
+    },
+    "CTA": {
+      "type": "component",
+      "component": "common-sections.cta-block",
+      "repeatable": false
+    },
+    "DriverSearchInfo": {
+      "type": "component",
+      "component": "common-sections.driver-search-info",
+      "repeatable": false
+    },
+    "SEO": {
+      "type": "component",
+      "component": "common-sections.seo",
+      "repeatable": false
+    }
+  }
+}

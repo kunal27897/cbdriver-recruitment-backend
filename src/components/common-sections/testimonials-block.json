@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_common_sections_testimonials_blocks",
+  "info": {
+    "displayName": "TestimonialsBlock"
+  },
+  "options": {},
+  "attributes": {
+    "SupportingImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Heading": {
+      "type": "string"
+    },
+    "BackgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "CTAButton": {
+      "type": "component",
+      "component": "common-sections.button",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

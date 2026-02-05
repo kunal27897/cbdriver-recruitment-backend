@@ -1,0 +1,51 @@
+{
+  "collectionName": "components_common_sections_driver_ad_promos",
+  "info": {
+    "displayName": "DriverAdPromo"
+  },
+  "options": {},
+  "attributes": {
+    "Heading": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "string"
+    },
+    "CTAButton1Text": {
+      "type": "string"
+    },
+    "CTAButton2Text": {
+      "type": "string"
+    },
+    "DriverPhoto": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "DriverName": {
+      "type": "string"
+    },
+    "DriverMeta": {
+      "type": "component",
+      "component": "common-sections.points",
+      "repeatable": true
+    },
+    "SummaryTitle": {
+      "type": "string"
+    },
+    "Summary": {
+      "type": "string"
+    },
+    "Tabs": {
+      "type": "component",
+      "component": "common-sections.tabs-block",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

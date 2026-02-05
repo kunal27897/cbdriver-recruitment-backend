@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_common_sections_about_us_heroes",
+  "info": {
+    "displayName": "AboutUsHero"
+  },
+  "options": {},
+  "attributes": {
+    "Heading": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "blocks"
+    },
+    "Image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Features": {
+      "type": "component",
+      "component": "common-sections.features",
+      "repeatable": true
+    },
+    "CTAButton1Text": {
+      "type": "string"
+    },
+    "CTAButton": {
+      "type": "component",
+      "component": "common-sections.button",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

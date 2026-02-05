@@ -1,0 +1,73 @@
+{
+  "kind": "singleType",
+  "collectionName": "common_settings",
+  "info": {
+    "singularName": "common-setting",
+    "pluralName": "common-settings",
+    "displayName": "Common Setting"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "HeaderNavigation": {
+      "type": "component",
+      "component": "common-sections.header-navigation",
+      "repeatable": true
+    },
+    "HeaderExtraLinks": {
+      "type": "component",
+      "component": "common-sections.extra-links",
+      "repeatable": true
+    },
+    "FooterText": {
+      "type": "string"
+    },
+    "FooterContactTitle": {
+      "type": "string"
+    },
+    "FooterContact": {
+      "type": "string"
+    },
+    "FooterEmailTitle": {
+      "type": "string"
+    },
+    "FooterEmail": {
+      "type": "string"
+    },
+    "FooterCopyright": {
+      "type": "string"
+    },
+    "FooterNavigation": {
+      "type": "component",
+      "component": "common-sections.header-navigation",
+      "repeatable": true
+    },
+    "FooterExtraLinks": {
+      "type": "component",
+      "component": "common-sections.extra-links",
+      "repeatable": true
+    },
+    "PlatformHighlightBlock": {
+      "type": "component",
+      "component": "common-sections.platform-highlight-block",
+      "repeatable": false
+    },
+    "SEO": {
+      "type": "component",
+      "component": "common-sections.seo",
+      "repeatable": false
+    }
+  }
+}

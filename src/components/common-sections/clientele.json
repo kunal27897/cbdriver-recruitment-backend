@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_common_sections_clienteles",
+  "info": {
+    "displayName": "Clientele"
+  },
+  "options": {},
+  "attributes": {
+    "Heading": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "string"
+    },
+    "Logos": {
+      "type": "component",
+      "component": "common-sections.logos",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

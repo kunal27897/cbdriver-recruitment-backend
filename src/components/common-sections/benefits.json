@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_common_sections_benefits",
+  "info": {
+    "displayName": "Benefits"
+  },
+  "options": {},
+  "attributes": {
+    "Points": {
+      "type": "component",
+      "component": "common-sections.points",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_common_sections_hero_statements",
+  "info": {
+    "displayName": "HeroStatement"
+  },
+  "options": {},
+  "attributes": {
+    "Text": {
+      "type": "string"
+    },
+    "Image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

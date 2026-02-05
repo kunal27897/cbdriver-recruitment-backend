@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_common_sections_contact_us_blocks",
+  "info": {
+    "displayName": "ContactUsBlock"
+  },
+  "options": {},
+  "attributes": {
+    "Heading": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "blocks"
+    },
+    "ContactCardTitle": {
+      "type": "string"
+    },
+    "ContactCardContent": {
+      "type": "component",
+      "component": "common-sections.card-content",
+      "repeatable": true
+    },
+    "ContactCardSupportingText": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

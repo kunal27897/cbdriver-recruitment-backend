@@ -1,0 +1,40 @@
+{
+  "kind": "singleType",
+  "collectionName": "features_pages",
+  "info": {
+    "singularName": "features-page",
+    "pluralName": "features-pages",
+    "displayName": "Features Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "FeaturesBanner": {
+      "type": "component",
+      "component": "common-sections.features-banner",
+      "repeatable": false
+    },
+    "AdPurchaseDetails": {
+      "type": "component",
+      "component": "common-sections.ad-purchase-details",
+      "repeatable": false
+    },
+    "DriverSearchDetails": {
+      "type": "component",
+      "component": "common-sections.driver-search-details",
+      "repeatable": false
+    },
+    "DashboardFeatures": {
+      "type": "component",
+      "component": "common-sections.dashboard-features",
+      "repeatable": false
+    },
+    "OtherBenefits": {
+      "type": "component",
+      "component": "common-sections.other-benefits",
+      "repeatable": false
+    }
+  }
+}

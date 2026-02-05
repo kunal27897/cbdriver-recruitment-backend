@@ -1,0 +1,50 @@
+{
+  "collectionName": "components_common_sections_ad_purchase_details",
+  "info": {
+    "displayName": "AdPurchaseDetails"
+  },
+  "options": {},
+  "attributes": {
+    "Heading": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "string"
+    },
+    "Points": {
+      "type": "component",
+      "component": "common-sections.points",
+      "repeatable": true
+    },
+    "Note": {
+      "type": "string"
+    },
+    "CTAButtonText": {
+      "type": "string"
+    },
+    "MainImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "BoxImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "BoxContent": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

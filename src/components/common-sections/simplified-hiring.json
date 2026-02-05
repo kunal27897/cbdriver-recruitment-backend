@@ -1,0 +1,54 @@
+{
+  "collectionName": "components_common_sections_simplified_hirings",
+  "info": {
+    "displayName": "SimplifiedHiring"
+  },
+  "options": {},
+  "attributes": {
+    "Heading": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "blocks"
+    },
+    "Image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "BackgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "YoutubeUrl": {
+      "type": "string"
+    },
+    "Features": {
+      "type": "component",
+      "component": "common-sections.features",
+      "repeatable": true
+    },
+    "CTAButton": {
+      "type": "component",
+      "component": "common-sections.button",
+      "repeatable": false
+    },
+    "Points": {
+      "type": "component",
+      "component": "common-sections.points",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

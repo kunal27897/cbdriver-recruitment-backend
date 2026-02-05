@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_common_sections_fa_qs",
+  "info": {
+    "displayName": "FAQs Block"
+  },
+  "options": {},
+  "attributes": {
+    "Heading": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "blocks"
+    },
+    "FAQBlock": {
+      "type": "component",
+      "component": "common-sections.blocks",
+      "repeatable": true
+    },
+    "CTAButton": {
+      "type": "component",
+      "component": "common-sections.button",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_common_sections_recruiter_features",
+  "info": {
+    "displayName": "RecruiterFeature"
+  },
+  "options": {},
+  "attributes": {
+    "Icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Heading": {
+      "type": "string"
+    },
+    "Points": {
+      "type": "component",
+      "component": "common-sections.points",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

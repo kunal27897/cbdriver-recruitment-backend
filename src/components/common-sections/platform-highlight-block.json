@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_common_sections_platform_highlight_blocks",
+  "info": {
+    "displayName": "PlatformHighlightBlock"
+  },
+  "options": {},
+  "attributes": {
+    "Heading": {
+      "type": "string"
+    },
+    "BackgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Features": {
+      "type": "component",
+      "component": "common-sections.features",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,40 @@
+{
+  "kind": "singleType",
+  "collectionName": "testimonials_pages",
+  "info": {
+    "singularName": "testimonials-page",
+    "pluralName": "testimonials-pages",
+    "displayName": "Testimonials Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "TestimonialsBanner": {
+      "type": "component",
+      "component": "common-sections.testimonials-banner",
+      "repeatable": false
+    },
+    "Statistics": {
+      "type": "component",
+      "component": "common-sections.statistics",
+      "repeatable": false
+    },
+    "TestimonialsList": {
+      "type": "component",
+      "component": "common-sections.testimonials-list",
+      "repeatable": false
+    },
+    "CTAWithButton": {
+      "type": "component",
+      "component": "common-sections.cta-with-button",
+      "repeatable": false
+    },
+    "SEO": {
+      "type": "component",
+      "component": "common-sections.seo",
+      "repeatable": false
+    }
+  }
+}

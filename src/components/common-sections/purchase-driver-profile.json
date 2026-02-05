@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_common_sections_purchase_driver_profiles",
+  "info": {
+    "displayName": "PurchaseDriverProfile"
+  },
+  "options": {},
+  "attributes": {
+    "Heading": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
