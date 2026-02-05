@@ -512,16 +512,12 @@ export interface CommonSectionsSimplifiedHiring extends Struct.ComponentSchema {
     displayName: 'SimplifiedHiring';
   };
   attributes: {
-    BackgroundImage: Schema.Attribute.Media<
-      'images' | 'files' | 'videos' | 'audios'
-    >;
-    CTAButton: Schema.Attribute.Component<'common-sections.button', false>;
+    CTAButtonText: Schema.Attribute.String;
     Description: Schema.Attribute.Blocks;
-    Features: Schema.Attribute.Component<'common-sections.features', true>;
     Heading: Schema.Attribute.String;
     Image: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
     Points: Schema.Attribute.Component<'common-sections.points', true>;
-    YoutubeUrl: Schema.Attribute.String;
+    SubHeading: Schema.Attribute.String;
   };
 }
 
@@ -548,7 +544,10 @@ export interface CommonSectionsSmartHiringSolution
     CTASubtitle: Schema.Attribute.String;
     CTATitle: Schema.Attribute.String;
     Description: Schema.Attribute.String;
-    Features: Schema.Attribute.Component<'common-sections.features', true>;
+    Features: Schema.Attribute.Component<
+      'common-sections.feature-points',
+      true
+    >;
     Heading: Schema.Attribute.String;
   };
 }

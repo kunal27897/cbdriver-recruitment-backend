@@ -35,6 +35,11 @@
       "type": "component",
       "component": "common-sections.other-benefits",
       "repeatable": false
+    },
+    "SEO": {
+      "type": "component",
+      "component": "common-sections.seo",
+      "repeatable": false
     }
   }
 }

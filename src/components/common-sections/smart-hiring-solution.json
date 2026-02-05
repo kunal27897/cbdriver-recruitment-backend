@@ -24,7 +24,7 @@
     },
     "Features": {
       "type": "component",
-      "component": "common-sections.features",
+      "component": "common-sections.feature-points",
       "repeatable": true
     }
   },
