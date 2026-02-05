@@ -498,7 +498,7 @@ export interface CommonSectionsSeo extends Struct.ComponentSchema {
   attributes: {
     canonicalURL: Schema.Attribute.String;
     keywords: Schema.Attribute.Text;
-    metaDescription: Schema.Attribute.Blocks;
+    metaDescription: Schema.Attribute.Text;
     metaImage: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
     metaTitle: Schema.Attribute.String;
     SearchEngineCrawl: Schema.Attribute.Boolean &

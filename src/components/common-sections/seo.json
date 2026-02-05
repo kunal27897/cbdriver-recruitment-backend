@@ -9,7 +9,7 @@
       "type": "string"
     },
     "metaDescription": {
-      "type": "blocks"
+      "type": "text"
     },
     "keywords": {
       "type": "text"
