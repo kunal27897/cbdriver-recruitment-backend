@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_common_sections_testimonials_with_images",
+  "info": {
+    "displayName": "TestimonialsWithImage"
+  },
+  "options": {},
+  "attributes": {
+    "Text": {
+      "type": "string"
+    },
+    "Logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

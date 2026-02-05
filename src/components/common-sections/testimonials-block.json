@@ -32,6 +32,11 @@
       "type": "component",
       "component": "common-sections.button",
       "repeatable": false
+    },
+    "Testimonials": {
+      "type": "component",
+      "component": "common-sections.testimonials-with-image",
+      "repeatable": true
     }
   },
   "config": {}

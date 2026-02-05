@@ -646,6 +646,10 @@ export interface CommonSectionsTestimonialsBlock
     SupportingImage: Schema.Attribute.Media<
       'images' | 'files' | 'videos' | 'audios'
     >;
+    Testimonials: Schema.Attribute.Component<
+      'common-sections.testimonials-with-image',
+      true
+    >;
   };
 }
 
@@ -665,6 +669,18 @@ export interface CommonSectionsTestimonialsList extends Struct.ComponentSchema {
       'common-sections.testimonial',
       true
     >;
+  };
+}
+
+export interface CommonSectionsTestimonialsWithImage
+  extends Struct.ComponentSchema {
+  collectionName: 'components_common_sections_testimonials_with_images';
+  info: {
+    displayName: 'TestimonialsWithImage';
+  };
+  attributes: {
+    Logo: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
+    Text: Schema.Attribute.String;
   };
 }
 
@@ -719,6 +735,7 @@ declare module '@strapi/strapi' {
       'common-sections.testimonials-banner': CommonSectionsTestimonialsBanner;
       'common-sections.testimonials-block': CommonSectionsTestimonialsBlock;
       'common-sections.testimonials-list': CommonSectionsTestimonialsList;
+      'common-sections.testimonials-with-image': CommonSectionsTestimonialsWithImage;
     }
   }
 }
